@@ -1,0 +1,12 @@
+node_modules/
+.firebase/
+.firebaserc
+*.log
+.DS_Store
+# Nunca subas tus datos reales: solo el Excel ficticio de public/ejemplo/
+*.xlsx
+*.xls
+*.xlsm
+!public/ejemplo/cuentas-ejemplo.xlsx
+copia-*.json
+cuentas-casa-copia-*.json

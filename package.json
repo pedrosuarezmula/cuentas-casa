@@ -1,0 +1,19 @@
+{
+  "name": "cuentas-casa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación web para llevar las cuentas de casa a partir de un Excel: importación con detección de cambios, edición, avisos por Telegram y sincronización con Firebase.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "generar-ejemplo": "node scripts/generar-ejemplo.js",
+    "demo": "npx --yes http-server public -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "jsdom": "24.1.3",
+    "xlsx": "0.18.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

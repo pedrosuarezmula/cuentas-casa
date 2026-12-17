@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Usuarios (creados en Authentication → Usuarios) que pueden ver y editar las cuentas.
+    // Cambia los correos y despliega: firebase deploy --only firestore:rules
+    function permitido() {
+      return request.auth != null
+        && request.auth.token.email.lower() in [
+          'persona1@ejemplo.com',
+          'persona2@ejemplo.com'
+        ];
+    }
+
+    match /{document=**} {
+      allow read, write: if permitido();
+    }
+  }
+}
