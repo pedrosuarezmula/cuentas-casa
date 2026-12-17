@@ -4,7 +4,7 @@ Aplicación web para llevar las cuentas de una casa **a partir del Excel que ya 
 entiende su estructura (ingresos, bloques de gasto, cuentas, adelantos, recibos de la luz…) y lo convierte
 en una app para consultar, editar y apuntar gastos desde el móvil, sincronizada entre varias personas.
 
-**[▶ Probar la demo](https://TU-USUARIO.github.io/cuentas-casa/)** · funciona sin registrarse, con datos ficticios
+**[▶ Probar la demo](https://pedrosuarezmula.github.io/cuentas-casa/)** · funciona sin registrarse, con datos ficticios
 
 > Todos los datos del repositorio y de la demo son **ficticios**. Los genera un script
 > ([`scripts/generar-ejemplo.js`](scripts/generar-ejemplo.js)) con personas, conceptos, empresas e importes inventados.
